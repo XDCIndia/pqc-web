@@ -232,7 +232,7 @@ export async function getContributionDetail(trackSlug: string, id: string): Prom
   };
 }
 
-function formatTrack(track: string): string {
+export function formatTrack(track: string): string {
   const display: Record<string, string> = {
     "verified-ethereum": "verified xdc",
     "pq-evm-blueprints": "pq xdc blueprints",
